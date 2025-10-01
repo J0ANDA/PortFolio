@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Portfolio | Desarrollador Web</title>
+    <meta name="description" content="Portfolio de desarrollador web: proyectos, habilidades y contacto." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#inicio">Saltar al contenido</a>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="logo" href="#inicio">&lt;J0ANDA / Dev&gt;</a>
+        <nav class="nav" aria-label="Principal">
+          <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+            <span class="sr-only">Abrir menú</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <ul class="nav__list" id="primaryNav">
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">
+          <span class="theme-toggle__icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main id="inicio">
+      <section class="hero container">
+        <div class="hero__content">
+          <div class="avatar">
+            <img src="img/yo.jpg" alt="Foto de Juan David" loading="lazy" />
+          </div>
+          <p class="eyebrow">Hola, soy</p>
+          <h1>Juan David <br> Fortunes Herrera</h1>
+          <div class="about__text">
+            <p class="hero__role">Desarrollador Web</p>
+            <div class="about__actions">
+              <a class="btn btn--primary" href="#contacto">Hablemos</a>
+              <a class="btn btn--ghost" href="#proyectos">Ver proyectos</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="orb orb--1"></div>
+          <div class="orb orb--2"></div>
+          <div class="grid-bg"></div>
+        </div>
+      </section>
+
+      <!-- Sobre mí -->
+      <section class="section container" id="sobre-mi" aria-labelledby="sobre-mi-title">
+        <div class="section__header">
+          <h2 id="sobre-mi-title">Sobre mí</h2>
+        </div>
+        <div class="about">
+          <div>
+            <p>
+              Mi nombre es Juan David Fortunes Herrera, tengo 22 años y estoy recién graduado del ciclo formativo de 
+              desarrollo de aplicaciones web.
+            </p>
+            <p>
+              Actualmente mi principal es seguir aprendiendo y mejorar mis habilidades como desarrollador, explorando nuevas 
+              tecnologías para crear aplicaciones modernas y eficientes. Por ello, gustaría incorporarme a un equipo de trabajo donde pueda aportar con mis conocimientos, y al mismo
+              tiempo poder seguir aprendiendo y creciendo profesionalmente.
+            </p>
+            <p>
+              Desde joven siempre me interesé por la tecnología y la programación, y ahora tengo la oportunidad de hacer lo que me 
+              gusta. 
+            </p> 
+        </div>
+      </section>
+
+      <section class="section container" id="proyectos" aria-labelledby="proyectos-title">
+        <div class="section__header">
+          <h2 id="proyectos-title">Proyectos destacados</h2>
+          <p class="section__subtitle">Una selección de trabajos recientes.</p>
+        </div>
+        <div class="projects">
+          <!-- Card 1 -->
+          <article class="card project" tabindex="0" data-repo="https://github.com/J0ANDA/Mercatto-Revalia">
+            <div class="project__media" style="--image: url('../img/Mercatto-Revalia.png')"></div>
+            <div class="project__content">
+              <h3 class="project__title">E-commerce Mercatto Revalia</h3>
+              <p class="project__desc">Catálogo dinámico, carrito de compra y creación/edición de productos .</p>
+              <ul class="tags">
+                <li>PHP</li>
+                <li>JS</li>
+                <li>CSS</li>
+              </ul>
+            </div>
+          </article>
+          <!-- Card 2 -->
+           
+        </div>
+      </section>
+
+      <section class="section container" id="habilidades" aria-labelledby="habilidades-title">
+        <div class="section__header">
+          <h2 id="habilidades-title">Habilidades</h2>
+          <p class="section__subtitle">Tecnologías trabajadas.</p>
+        </div>
+        <ul class="skills skills--icons" aria-label="Iconos de tecnologías">
+          <li class="skill"><i class="devicon-html5-plain colored" title="HTML5" aria-hidden="true"></i></li>
+          <li class="skill"><i class="devicon-css3-plain colored" title="CSS3" aria-hidden="true"></i></li>
+          <li class="skill"><i class="devicon-javascript-plain colored" title="JavaScript" aria-hidden="true"></i></li>
+          <li class="skill"><i class="devicon-react-original colored" title="React" aria-hidden="true"></i></li>
+          <li class="skill"><i class="devicon-php-plain colored" title="PHP" aria-hidden="true"></i></li>
+          <li class="skill"><i class="devicon-git-plain colored" title="Git" aria-hidden="true"></i></li>
+          <li class="skill"><i class="devicon-tailwindcss-plain colored" title="Tailwind" aria-hidden="true"></i></li>
+        </ul>
+      </section>
+
+
+      <section class="section container" id="contacto" aria-labelledby="contacto-title">
+        <div class="contact">
+          <div class="contact__text">
+            <h2 id="contacto-title">Contacto</h2>
+            <p>¿Tienes un proyecto en mente? Envíame un mensaje:</p>
+            <ul class="social" aria-label="Redes sociales">
+              <li><a href="https://github.com/J0ANDA" target="_blank" rel="noopener" aria-label="GitHub"><i class="devicon-github-original"></i> GitHub</a></li>
+              <li><a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="devicon-linkedin-plain"></i> LinkedIn</a></li>
+              <li><a href="mailto:jfortunesherrera@gmail.com" aria-label="Email">✉️ Email</a></li>
+            </ul>
+          </div>
+          <form class="contact__form" name="contact" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="contact" />
+            <div class="field">
+              <label for="name">Nombre</label>
+              <input id="name" name="name" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Enviar</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Derechos reservados por Juan David Fortunes Herrera.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+  </html>
+
+
